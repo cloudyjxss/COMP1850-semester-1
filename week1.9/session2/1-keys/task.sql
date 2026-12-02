@@ -4,3 +4,5 @@
 .tables
 
 .schema table_name
+
+select * from reviews;

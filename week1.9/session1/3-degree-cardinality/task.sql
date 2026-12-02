@@ -1,3 +1,4 @@
+sqlite3 leeds_eats.db
 .headers on
 .mode column
 
