@@ -5,3 +5,10 @@
 
 # Your program should display dataset size, mean and median,
 # followed by the individual values (using a for loop)
+
+filename = input("Enter a filename: ")
+f = open(filename, "a")
+line_input = input("Enter your data, 'STOP' to finish: ")
+while line_input.upper() != "STOP":
+    f.write(f"{line_input}\n")
+    line_input = input("Enter your data, 'STOP' to finish: ")
